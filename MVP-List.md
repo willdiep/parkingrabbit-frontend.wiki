@@ -27,8 +27,8 @@
 ### 5. Production README (2/11)
 ### 6. Hosting on Heroku (2/12)
 
-### Version 2.0:
-### 8. Reviews
+## Version 2.0:
+### 7. Reviews
 * Signed in users can post reviews for listings they have booked.
 * Signed in users can also rate listings out of five stars.
 * Signed in users can delete reviews that they have written.
