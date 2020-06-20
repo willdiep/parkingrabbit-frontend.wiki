@@ -1,6 +1,6 @@
 # MVP List
 
-### 1. Account creation, login, and demo login (7/30)
+### 1. Account signup and login (7/30)
 * User can sign up, sign in, and log out of the site.
 * Users can use demo login to enter the site and explore its features.
 * Users can't access certain features without logging in first.
