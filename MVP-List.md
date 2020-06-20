@@ -5,13 +5,13 @@
 * Domain Model
 * User Flow Diagram
 
-### 1. Account signup and login (1/29 - 2/1)
+### 1. Account signup and login (1/29 - 1/31)
 * User can sign up, sign in, and log out of the site.
 * Users can use login to enter the site and explore its features.
 * Users can't access certain features without logging in first.
 
-### 2. Listings (2/2 - 2/5)
-* All users can access map page
+### 2. Listings (2/1 - 2/5)
+* All users can enter location and access map page
 * Listings have photos, descriptions, guest reviews, calendar availability, and map location.
 * All users are able to view parking listings.
 
